@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" width="480" height="400" role="img" aria-label="An AI agent built with Google ADK and Gemini, connected to MCP, A2A, Vertex AI, Kubernetes, Terraform and Antigravity">
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .name { fill: #ffffff; font-size: 15px; font-weight: 700; }
+    .role { fill: #9aa5ce; font-size: 11px; }
+    .link { stroke: #70a5fd; stroke-width: 2; stroke-dasharray: 5 7; fill: none; opacity: .75; animation: flow 1.2s linear infinite; }
+    .node { fill: #24283b; stroke: #3b4cca; stroke-width: 1.5; animation: glow 6s ease-in-out infinite; }
+    .ring { fill: none; stroke: #70a5fd; stroke-width: 2; transform-origin: 240px 200px; animation: pulse 2.4s ease-out infinite; }
+    .d1 { animation-delay: 1s; } .d2 { animation-delay: 2s; } .d3 { animation-delay: 3s; }
+    .d4 { animation-delay: 4s; } .d5 { animation-delay: 5s; }
+    @keyframes flow { to { stroke-dashoffset: -24; } }
+    @keyframes pulse { from { transform: scale(1); opacity: .8; } to { transform: scale(1.4); opacity: 0; } }
+    @keyframes glow { 0%, 25%, 100% { stroke: #3b4cca; } 10% { stroke: #7dcfff; } }
+  </style>
+  <defs>
+    <linearGradient id="core" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4cca"/>
+      <stop offset="1" stop-color="#70a5fd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="480" height="400" rx="16" fill="#1a1b27"/>
+
+  <path class="link" d="M240 200 L240 52"/>
+  <path class="link" d="M240 200 L390 122"/>
+  <path class="link" d="M240 200 L390 278"/>
+  <path class="link" d="M240 200 L240 348"/>
+  <path class="link" d="M240 200 L90 278"/>
+  <path class="link" d="M240 200 L90 122"/>
+
+  <circle class="ring" cx="240" cy="200" r="64"/>
+  <circle cx="240" cy="200" r="64" fill="url(#core)"/>
+  <text class="name" x="240" y="194" style="font-size:18px">AI Agent</text>
+  <text class="role" x="240" y="214" style="fill:#ffffff">ADK + Gemini</text>
+
+  <rect class="node" x="177" y="26" width="126" height="52" rx="12"/>
+  <text class="name" x="240" y="49">MCP</text>
+  <text class="role" x="240" y="66">tools</text>
+
+  <rect class="node d1" x="327" y="96" width="126" height="52" rx="12"/>
+  <text class="name" x="390" y="119">A2A</text>
+  <text class="role" x="390" y="136">agent to agent</text>
+
+  <rect class="node d2" x="327" y="252" width="126" height="52" rx="12"/>
+  <text class="name" x="390" y="275">Vertex AI</text>
+  <text class="role" x="390" y="292">runtime</text>
+
+  <rect class="node d3" x="177" y="322" width="126" height="52" rx="12"/>
+  <text class="name" x="240" y="345">Kubernetes</text>
+  <text class="role" x="240" y="362">orchestrate</text>
+
+  <rect class="node d4" x="27" y="252" width="126" height="52" rx="12"/>
+  <text class="name" x="90" y="275">Terraform</text>
+  <text class="role" x="90" y="292">provision</text>
+
+  <rect class="node d5" x="27" y="96" width="126" height="52" rx="12"/>
+  <text class="name" x="90" y="119">Antigravity</text>
+  <text class="role" x="90" y="136">build</text>
+</svg>
