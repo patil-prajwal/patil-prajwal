@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=70A5FD&center=true&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B+Welcome+to+my+profile!;Building+AI+Agents+with+Google+ADK+%26+Gemini+%F0%9F%A4%96;5x+Google+Cloud+Certified+%E2%98%81%EF%B8%8F;Always+learning+something+new+%F0%9F%9A%80" alt="Typing introduction"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1200&color=70A5FD&center=true&vCenter=true&width=750&lines=Hi+there+%F0%9F%91%8B+Welcome+to+my+profile!;Building+AI+Agents+with+Google+ADK+%26+Gemini+%F0%9F%A4%96;5x+Google+Cloud+Certified+%E2%98%81%EF%B8%8F;Always+learning+something+new+%F0%9F%9A%80" alt="Typing introduction"/>
 </p>
 
 <p align="center">
