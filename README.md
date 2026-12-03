@@ -64,22 +64,24 @@ I'm a **Lead Software Engineer** at **Persistent Systems** in **Pune, India** ðŸ
 <table>
   <tr>
     <td align="center" width="120">
-      <img height="48" src="https://raw.githubusercontent.com/google/adk-python/main/assets/agent-development-kit.png" alt="Google ADK"/><br/><sub><b>Google ADK</b></sub>
+      <img width="48" src="https://raw.githubusercontent.com/google/adk-python/main/assets/agent-development-kit.png" alt="Google ADK"/><br/><sub><b>Google ADK</b></sub>
     </td>
     <td align="center" width="120">
-      <img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini"/><br/><sub><b>Gemini</b></sub>
+      <img width="40" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/gemini-color.svg" alt="Gemini"/><br/><sub><b>Gemini</b></sub>
     </td>
     <td align="center" width="120">
-      <img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg" alt="Antigravity"/><br/><sub><b>Antigravity</b></sub>
+      <img width="40" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/antigravity-color.svg" alt="Antigravity"/><br/><sub><b>Antigravity</b></sub>
     </td>
     <td align="center" width="120">
-      <img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" alt="Vertex AI"/><br/><sub><b>Vertex AI</b></sub>
+      <img width="40" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/vertexai-color.svg" alt="Vertex AI"/><br/><sub><b>Vertex AI</b></sub>
     </td>
     <td align="center" width="120">
-      <img height="48" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/googlecloud-color.svg" alt="Google Cloud"/><br/><sub><b>Google Cloud</b></sub>
+      <img width="40" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/googlecloud-color.svg" alt="Google Cloud"/><br/><sub><b>Google Cloud</b></sub>
     </td>
   </tr>
 </table>
+
+<br/>
 
 <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="Model Context Protocol"/>
 <img src="https://img.shields.io/badge/A2A_Protocol-3B4CCA?style=for-the-badge&logo=google&logoColor=white" alt="Agent2Agent protocol"/>
@@ -168,16 +170,16 @@ I'm a **Lead Software Engineer** at **Persistent Systems** in **Pune, India** ðŸ
 ## ðŸ“Š GitHub Analytics
 
 <div align="center">
-  <img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=patil-prajwal&theme=tokyonight" alt="Contribution overview"/>
+  <img width="76%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=patil-prajwal&theme=tokyonight" alt="Contribution overview"/>
   <br/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=patil-prajwal&theme=tokyonight" alt="Repositories per language"/>
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=patil-prajwal&theme=tokyonight" alt="Most committed languages"/>
+  <img width="37.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=patil-prajwal&theme=tokyonight" alt="Repositories per language"/>
+  <img width="37.5%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=patil-prajwal&theme=tokyonight" alt="Most committed languages"/>
   <br/>
-  <img width="70%" src="https://streak-stats.demolab.com?user=patil-prajwal&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
+  <img width="56%" src="https://streak-stats.demolab.com?user=patil-prajwal&theme=tokyonight&hide_border=true" alt="Contribution streak"/>
 </div>
 
 <h3 align="center">âœ¨ Let's connect and build something awesome together! âœ¨</h3>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4cca,100:70a5fd&height=120&section=footer" alt=""/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4cca,100:70a5fd&height=80&section=footer" alt=""/>
 </p>
